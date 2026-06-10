@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ChallengeLiverpool</string>
+    <string name="search_screen_title">Challenge Liverpool</string>
+    <string name="search_placeholder">Buscar...</string>
+    <string name="sort_products">Ordenar productos</string>
+    <string name="sort_default">Default</string>
+    <string name="sort_low_price">Menor precio</string>
+    <string name="sort_high_price">Mayor precio</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="error_appending_prefix">Error appending: %1$s</string>
+    <string name="colors_prefix">Colores: %1$s</string>
+    <string name="no_results_found">Sin resultados para tu búsqueda</string>
+</resources>
